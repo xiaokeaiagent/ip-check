@@ -1,9 +1,8 @@
+<img width="1220" height="2436" alt="ip-check-screenshot" src="https://github.com/user-attachments/assets/3f12b17a-285f-4f76-b64b-8496c41df495" />
 # IP 纯净度检测
 
 **打开自动测当前出口 IP，一眼看清是机房还是家宽、纯不纯净。开着节点测的就是节点 IP。**
 
-![界面截图](screenshots/main.png)
-<!-- 截图占位：发布前把 App 主界面截图放到 screenshots/main.png -->
 
 ## 这是什么
 
