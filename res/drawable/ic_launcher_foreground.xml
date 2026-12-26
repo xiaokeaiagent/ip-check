@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- 盾牌 + 对勾 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M54,22 L82,32 V54 C82,72 70,84 54,90 C38,84 26,72 26,54 V32 Z"/>
+    <path android:fillColor="#4F46E5" android:pathData="M47,66 L36,55 L41,50 L47,56 L66,37 L71,42 Z"/>
+    <path android:fillColor="#FACC15" android:pathData="M82,20m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+</vector>
